@@ -3,9 +3,10 @@
    <div align="center">
 <p>
 <img src="https://files.catbox.moe/qcv6f6.jpg" width="500" 
-   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dsotomfr4ksvg3fy6dcxzri54y&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true&bar_color=53b14f)](https://github.com/kittinan/spotify-github-profile)
 </p>
-  
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dsotomfr4ksvg3fy6dcxzri54y&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true&bar_color=53b14f)](https://github.com/kittinan/spotify-github-profile)  
+
   <table>
     <tr>
       <td>
